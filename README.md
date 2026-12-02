@@ -7,7 +7,7 @@ Análise exploratória e estatística da operação da Rede ParkTotal (51 unidad
 - **Manipulação e Análise de Dados:** `pandas` e `numpy`
 - **Visualização de Dados:** `matplotlib` e `seaborn`
 - **Ambientes de Desenvolvimento:** Google Colaboratory (`.ipynb`) e Jupyter Notebook
-- **Versionamento e Documentação:** Git, GitHub e Markdown
+
 
 ## Contexto de negócio
 
